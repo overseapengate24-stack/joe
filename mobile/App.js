@@ -1,9 +1,9 @@
-import { StatusBar } from 'expo-status-bar';
 import { useState } from 'react';
 import {
   Image,
   Pressable,
   ScrollView,
+  StatusBar,
   StyleSheet,
   Text,
   View,
@@ -14,7 +14,7 @@ export default function App() {
 
   return (
     <View style={styles.root}>
-      <StatusBar style="light" />
+      <StatusBar barStyle="light-content" backgroundColor="#0b0f19" />
       <ScrollView
         contentContainerStyle={styles.scroll}
         showsVerticalScrollIndicator={false}
